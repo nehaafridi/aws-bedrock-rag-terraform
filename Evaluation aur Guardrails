@@ -1,0 +1,4 @@
+## 📊 Evaluation & Guardrails
+- **Chunking trade-off:** Semantic/section-aware chunks keep runbook steps intact better than fixed tiny splits.
+- **Missing-context guardrail:** When retrieved chunks do not answer the query, the pipeline returns an explicit fallback instead of guessing.
+- **Sample runbook:** See `examples/runbook_api_gateway_502.md`.
